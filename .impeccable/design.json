@@ -1,0 +1,167 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-07-22T00:00:00-04:00",
+  "title": "Design System: FrankieJValdez.com",
+  "extensions": {
+    "colorMeta": {
+      "tube-black": {
+        "role": "neutral",
+        "displayName": "Tube Black",
+        "canonical": "#010703",
+        "tonalRamp": ["#000000", "#010703", "#031008", "#07180c", "#0d2714", "#173c20", "#2d5b36", "#5c8263"]
+      },
+      "tube-black-soft": {
+        "role": "neutral",
+        "displayName": "Tube Black Soft",
+        "canonical": "#031008",
+        "tonalRamp": ["#010402", "#031008", "#071b0e", "#0c2a16", "#173d21", "#2c5736", "#527860", "#8ca192"]
+      },
+      "phosphor": {
+        "role": "primary",
+        "displayName": "P1 Phosphor",
+        "canonical": "#87f99b",
+        "tonalRamp": ["#082f10", "#0c4a19", "#176d26", "#29943b", "#4fbe62", "#87f99b", "#b7ffc2", "#e5ffe9"]
+      },
+      "phosphor-strong": {
+        "role": "primary",
+        "displayName": "Cursor Bloom",
+        "canonical": "#b7ffc2",
+        "tonalRamp": ["#0d3515", "#145421", "#237831", "#3ca34b", "#69d779", "#9af4a9", "#b7ffc2", "#ecffef"]
+      },
+      "afterimage": {
+        "role": "secondary",
+        "displayName": "Afterimage Green",
+        "canonical": "#65b971",
+        "tonalRamp": ["#09290f", "#10421a", "#1d5d29", "#337b3d", "#4e9c5a", "#65b971", "#9ed3a7", "#d8eddb"]
+      },
+      "dim-signal": {
+        "role": "secondary",
+        "displayName": "Dim Signal",
+        "canonical": "#4e9259",
+        "tonalRamp": ["#071e0c", "#0e3215", "#194820", "#2a602f", "#3f7b49", "#5e9b68", "#90bd98", "#d1e3d4"]
+      },
+      "shadow-green": {
+        "role": "neutral",
+        "displayName": "Shadow Green",
+        "canonical": "#0a3013",
+        "tonalRamp": ["#020c04", "#061d0b", "#0a3013", "#124a1f", "#246832", "#438b51", "#76ad81", "#bdd4c1"]
+      },
+      "fault-amber": {
+        "role": "tertiary",
+        "displayName": "Fault Amber",
+        "canonical": "#f4c95d",
+        "tonalRamp": ["#332506", "#59420d", "#806117", "#aa8328", "#d0a541", "#f4c95d", "#fbe09a", "#fff3d2"]
+      }
+    },
+    "typographyMeta": {
+      "display": { "displayName": "Display Signal", "purpose": "The first-view human offer only." },
+      "headline": { "displayName": "Transcript Headline", "purpose": "Section-level statements." },
+      "body": { "displayName": "Working Copy", "purpose": "Evidence, explanation, and biography." },
+      "label": { "displayName": "System Label", "purpose": "Commands, controls, metadata, and state." }
+    },
+    "shadows": [
+      {
+        "name": "tube-depth",
+        "value": "0 1.6rem 4.5rem rgba(0,0,0,.72), 0 .25rem 1rem rgba(92,255,112,.08)",
+        "purpose": "Physical depth around the entire CRT tube only."
+      },
+      {
+        "name": "primary-action",
+        "value": "0 .5rem 1.7rem rgba(73,255,99,.13)",
+        "purpose": "Low offset under the single primary action."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease-out",
+        "value": "cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "Tube start and tactile control movement."
+      },
+      {
+        "name": "tube-on",
+        "value": "760ms cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "One page-level phosphor startup sequence."
+      }
+    ],
+    "breakpoints": [
+      { "name": "rail-compact", "value": "1060px" },
+      { "name": "mobile-header", "value": "780px" },
+      { "name": "single-column", "value": "520px" }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "The one unmistakable page action in inverse cursor bloom.",
+      "html": "<button class=\"ds-btn-primary\">[ START A PROJECT ]</button>",
+      "css": ".ds-btn-primary{min-height:2.8rem;padding:.72rem 1rem;border:1px solid #b7ffc2;border-radius:0;color:#010703;background:#b7ffc2;font:700 .72rem/1.2 ui-monospace,monospace;letter-spacing:.075em;box-shadow:0 .5rem 1.7rem rgba(73,255,99,.13);transition:transform 180ms cubic-bezier(.16,1,.3,1),background 160ms ease}.ds-btn-primary:hover{background:#d6ffdc;transform:translateY(-2px)}.ds-btn-primary:focus-visible{outline:2px solid #b7ffc2;outline-offset:4px}"
+    },
+    {
+      "name": "Secondary Button",
+      "kind": "button",
+      "refersTo": "button-secondary",
+      "description": "A bracketed secondary action printed on clear glass.",
+      "html": "<button class=\"ds-btn-secondary\">[ VIEW SELECTED WORK ]</button>",
+      "css": ".ds-btn-secondary{min-height:2.8rem;padding:.72rem 1rem;border:1px solid #65b971;border-radius:0;color:#b7ffc2;background:transparent;font:700 .72rem/1.2 ui-monospace,monospace;letter-spacing:.075em;transition:transform 180ms cubic-bezier(.16,1,.3,1),background 160ms ease,color 160ms ease}.ds-btn-secondary:hover{color:#010703;background:#87f99b;transform:translateY(-2px)}.ds-btn-secondary:focus-visible{outline:2px solid #b7ffc2;outline-offset:4px}"
+    },
+    {
+      "name": "Status Chip",
+      "kind": "chip",
+      "refersTo": "status-chip",
+      "description": "A compact inverse output for current readiness.",
+      "html": "<span class=\"ds-status\">STATUS: READY</span>",
+      "css": ".ds-status{display:inline-block;padding:.45rem .65rem;border-radius:0;color:#010703;background:#87f99b;font:800 .64rem/1.2 ui-monospace,monospace;letter-spacing:.08em}"
+    },
+    {
+      "name": "Rail Navigation Link",
+      "kind": "nav",
+      "description": "Dim printed navigation that inverts at the current location.",
+      "html": "<a class=\"ds-nav-link ds-nav-link--active\" href=\"#work\">[ WORK ]</a>",
+      "css": ".ds-nav-link{display:block;padding:.72rem .65rem;color:#65b971;background:transparent;font:400 .78rem/1.2 ui-monospace,monospace;letter-spacing:.08em;text-decoration:none;transition:padding-left 160ms cubic-bezier(.16,1,.3,1),background 160ms ease,color 160ms ease}.ds-nav-link:hover,.ds-nav-link--active{padding-left:1rem;color:#010703;background:#87f99b}.ds-nav-link:focus-visible{outline:2px solid #b7ffc2;outline-offset:4px}"
+    },
+    {
+      "name": "Project Selector",
+      "kind": "custom",
+      "description": "A flat printed index row with explicit active state.",
+      "html": "<button class=\"ds-project-select\"><span>GoodJob</span><small>LIVE</small></button>",
+      "css": ".ds-project-select{display:flex;justify-content:space-between;width:100%;padding:1rem .8rem;border:0;border-bottom:1px solid #0a3013;border-radius:0;color:#b7ffc2;background:rgba(76,255,102,.065);font:400 .76rem/1.45 ui-monospace,monospace;text-align:left}.ds-project-select small{color:#f4c95d;font-size:.58rem;letter-spacing:.08em}.ds-project-select:focus-visible{outline:2px solid #b7ffc2;outline-offset:4px}"
+    },
+    {
+      "name": "Case Readout",
+      "kind": "custom",
+      "description": "The signature square evidence transcript for selected work.",
+      "html": "<article class=\"ds-readout\"><small>CASE FILE: GOODJOB / LIVE</small><h3>GoodJob</h3><p>Employer-direct feeds normalized into one searchable browser workflow.</p></article>",
+      "css": ".ds-readout{padding:1.75rem;border:1px solid #4e9259;border-radius:0;color:#87f99b;background:rgba(2,15,6,.45);font-family:ui-monospace,monospace}.ds-readout small{color:#f4c95d;letter-spacing:.08em}.ds-readout h3{margin:1rem 0 .75rem;color:#b7ffc2;font-size:2rem;line-height:1.08;letter-spacing:-.025em}.ds-readout p{max-width:65ch;margin:0;line-height:1.7}"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Machine Room Log",
+    "overview": "FrankieJValdez.com behaves like a green-phosphor operator terminal in a midnight machine room. It is a continuous, readable record of real problems observed, systems built, and outcomes checked. The terminal is an evidence device—not a costume: every state prints itself, every link reads as an action, and every project is documented like a useful entry in an operations history.\n\nThe system is dense but calm, technical but welcoming. It uses one visual voice, one grid, and a small state vocabulary to connect portfolio, resume, services, and contact without making visitors learn a fake command line.",
+    "keyCharacteristics": [
+      "Near-black curved-glass ground with phosphor text and restrained bloom.",
+      "A continuous transcript whose indentation, rules, and status labels create hierarchy.",
+      "Human explanations beside technical evidence, with no invented commercial claims.",
+      "Keyboard-friendly navigation and state changes that remain conventional underneath the terminal language.",
+      "Capability-aware scanlines, glow, and afterimages that disappear under reduced motion or constrained rendering."
+    ],
+    "rules": [
+      { "name": "The Phosphor Law", "body": "Color communicates recency and state: bright means current, dim means history, amber means attention. Do not distribute accents for variety.", "section": "colors" },
+      { "name": "The One-Face Rule", "body": "No serif, geometric sans, or novelty pixel font enters the system; hierarchy comes from scale, weight, case, indentation, and full-width rules.", "section": "typography" },
+      { "name": "The Curved-Glass Rule", "body": "Atmospheric glow belongs to the tube as a whole; component glow is reserved for cursor and active signal states.", "section": "elevation" }
+    ],
+    "dos": [
+      "Do make every major section readable as ordinary semantic web content before effects are applied.",
+      "Do use brightness, indentation, and printed state to express hierarchy.",
+      "Do let one orchestrated tube-on sequence establish the material, then keep the page calm.",
+      "Do retain conventional anchors, buttons, focus rings, and reduced-motion behavior beneath the terminal vocabulary."
+    ],
+    "donts": [
+      "Don't turn the page into a fake shell that requires visitors to know commands.",
+      "Don't use glowing card grids, floating glass panels, or cyberpunk gradients.",
+      "Don't let games or technical novelty obscure the local-business website service.",
+      "Don't animate text in a way that delays access to content or harms readability."
+    ]
+  }
+}
